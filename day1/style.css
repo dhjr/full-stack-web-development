@@ -1,0 +1,55 @@
+#massDialogue {
+  font-family: Oswald;
+}
+
+#mainHeading {
+  font-family: Oswald;
+  font-size: 100px;
+}
+
+.navList {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  text-decoration: none;
+}
+
+tr > * {
+  font-family: Oswald;
+  padding: 20px;
+}
+th:hover {
+  scale: 110%;
+}
+
+@keyframes testAnimation {
+  0% {
+    scale: 100%;
+  }
+  50% {
+    scale: 105%;
+  }
+  100% {
+    scale: 100%;
+  }
+}
+
+body {
+  background-color: #9fffba;
+}
+
+.sura {
+  animation-name: testAnimation;
+  animation-duration: 10ms;
+
+  animation-iteration-count: infinite;
+}
+
+#submitBtn {
+  padding: 10px 30px;
+  border-radius: 100px;
+}
+
+.ganga {
+  margin: 20px;
+}

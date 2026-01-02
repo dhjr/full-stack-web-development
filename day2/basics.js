@@ -9,9 +9,9 @@ console.log(typeof pi);
 //var KEYWORD
 var myname; //var has global scope
 
-myname = "nazmin";
+myname = "dhananjay";
 console.log(myname);
-myname = "nza";
+myname = "djr";
 console.log(myname);
 //allows you to redeclare same variable again
 var myname = "zzz";
@@ -85,7 +85,7 @@ console.log(`evenSum: ${evenSum}`);
 
 //objects
 let student = {
-  name: "nza",
+  name: "djr",
   age: 21,
 };
 console.log(student);
@@ -144,10 +144,8 @@ if (vote) {
 const employees = [
   { name: "john doe", age: 21 },
   { name: "jane doe", age: 22 },
-  { name: "nza", age: 23 },
+  { name: "djr", age: 23 },
 ];
-
-//forEach on arrays
 
 employees.forEach(display);
 
@@ -180,5 +178,17 @@ let sumEven = (n) => {
 
 console.log(sumEven(3));
 
-let para = document.getElementById("demo");
-para.innerHTML = "Hello";
+let p1 = document.getElementById("demo1");
+let p2 = document.getElementById("demo2");
+let p3 = document.getElementById("demo3");
+
+p1.innerHTML = "<h2>This is h2</h2>";
+p2.textContent = "This is using textContent";
+p3.innerText = "This is using innnertext";
+
+let p4 = document.getElementById("demo4");
+let p5 = document.getElementsByClassName("testClass");
+
+for (i = 0; i < p5.length; i++) {
+  p4.textContent = p5[i].textContent;
+}

@@ -192,3 +192,6 @@ let p5 = document.getElementsByClassName("testClass");
 for (i = 0; i < p5.length; i++) {
   p4.textContent = p5[i].textContent;
 }
+
+const p6 = document.querySelector(".queryClass");
+p6.textContent = "This is done using querySelector";

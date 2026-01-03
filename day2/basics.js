@@ -195,3 +195,10 @@ for (i = 0; i < p5.length; i++) {
 
 const p6 = document.querySelector(".queryClass");
 p6.textContent = "This is done using querySelector";
+
+function displayDate() {
+  const item = document.getElementById("demo5");
+  const today = new Date();
+  console.log(today);
+  item.innerHTML = today.toString();
+}
